@@ -12,7 +12,7 @@
 
     # The packaged glitch-soc release. Bump this and run `make refresh` to
     # regenerate gemset.nix, yarn-missing-hashes.json and both hashes below.
-    version = "4.7.6";
+    version = "4.7.10";
   in {
     packages.${system}.default = pkgs.mastodon.override {
       pname = "glitch-soc";
@@ -22,7 +22,7 @@
         owner = "glitch-soc";
         repo  = "mastodon";
         rev   = "v${version}";
-        hash  = "sha256-nmpn64RIOcLqHXZxxmdrJe2F6D6/7pujseKzoPdQApA=";
+        hash  = "sha256-1mmmhrNC3LblptbX3RRGjV1eJY0/RbWwDUI6Hc/yNXg=";
       };
 
       gemset = ./gemset.nix;
